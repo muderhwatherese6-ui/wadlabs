@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lan="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Forms 101</title>
+    </head>
+    <body>
+        <section id="simple-form">
+            <h2>Simple Form</h2>
+            <!--the form element-->
+            <form method="post"
+            action="process.php"
+            encrypt="multipart/form-data"
+            id="Simple-form"
+            name="simple-form"
+            class="forms-class">
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" name="username"
+            id="username">
+        </div>
+        <div class="form-group">
+            <label for="password">password</label>
+            <input type="password" name="password"
+            id="password">
+        </div>
+        <div class="form-group">
+            <input type="submit" name="login" value="Login">
+            <input type="reset"  name="reset" value="clear">
+        </div>
+    </form>
+        </form>
+        </section>
+        <section id="chicken-recipe-form">
+            <h2>Chicken Recipe </h2>
+            
+            <form method="post" action="process2.php">
+                <div class="form-group">
+                    <label for="recipe-title">
+                        Recipe Title
+                    </label>
+                    <input type="text" name="recipe-title" id="recipe-title"
+                    required>
+                </div>
+                <div class="form-group">
+                    <label for="dry-ingredients">
+                        Dry Ingredients
+                    </label>
+                    <input type="checkbox" name="dry-ingredients" id="salt" value="salt"
+                    required>salt
+
+                      <input type="checkbox" name="dry-ingredients" id="cayene" value="cayene"
+                    required>cayene
+
+                        <input type="checkbox" name="dry-ingredients" id="thyme" value="thyme"
+                    required>thyme
+
+                     <input type="checkbox" name="dry-ingredients" id="paprika" value="paprika"
+                    required>paprika
+
+                </div>
+                <div class="form-group">
+                    <label for="grilled">Grilled</label>
+                    <input type="radio" name="grilled" id="grilled-no" value="0">No
+                    <input type="radio" name="grilled" id="grilled-yes" value="1">Yes
+                </div>
+                <div class="form-group">
+                    <label for="steps">Steps</label>
+                    <textarea name="steps" id="steps"></textarea>
+                </div>
+                <div class="form-group">
+            <input type="submit" name="login" value="Login">
+            <input type="reset"  name="reset" value="clear">
+        </div>
+            </form>
+        </section>    
+           
+    </body>
+</html>
