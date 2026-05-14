@@ -35,10 +35,10 @@ Variables defined here become available everywhere in the stylesheet.
        =============================== */
 
     /* Neon cyan */
-    --col-cyan: #00d5d8;
+    --col-cyan: #d800b0;
 
     /* Bright electric cyan */
-    --col-cyan-light: #4ff6ea;
+    --col-cyan-light: #f64fc7;
 
     /* GTA VI pink/coral */
     --col-coral: #ff4f87;
