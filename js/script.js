@@ -151,6 +151,21 @@ console.log(students.attendance); //21
     console.log(student.name);
  } );
 
+ //@TODO : Show looping of objects
+
+//getting the keys of an aboject as an array
+console.log(Object.keys(student));
+
+//getting the values of an object as an array
+console.log(Object.values(student));
+
+//getting both keys and values of an object as an array
+console.log(Object.entries(student));
+
+/* DOM - Document Object Model (tree-like) */
+console.log(document);
+console.log(document);
+
  //getting the keys of an object as an array
  console.log(student)
 
