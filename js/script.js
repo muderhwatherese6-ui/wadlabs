@@ -21,7 +21,7 @@ let time; // declared outside the block
 
 if(true){
     time = "11:30";
-    var day ="4th";
+    var day = "4th";
     //const year = 2026;
 }
 
@@ -29,7 +29,7 @@ console.log(time);
 
 //scope (const , let-block) var ,global
 
-// function defination
+// function definition
 
 /**
  * A function that calculates the area of a rectangle
@@ -38,15 +38,15 @@ console.log(time);
  * @returns {int} area
  */
 
-function calculateArea(height ,width){
+function calculateArea(height, width){
 
     if(height == null){
-        console.log('height missing!')
+        console.log('height missing!');
     }else if(width == null){
-        console.log('width missing!')
+        console.log('width missing!');
     }else{
-        let area = height * width
-        return area
+        let area = height * width;
+        return area;
     }
 
    //console.log("function calculateArea")
@@ -56,33 +56,41 @@ function calculateArea(height ,width){
 //return a value is NOT printing out
 // execution - called
 
-console.log(calculateArea(20,3)) //one output 60
-console.log(calculateArea(20))//one output width mmissing
-console.log(calculateArea()) //height missing or??
+console.log(calculateArea(20,3)); //one output 60
+console.log(calculateArea(20));   //one output width missing
+console.log(calculateArea());     //height missing
 
 //function expression
 const add = function(number_1, number_2){
-    return number_1 +number_2
-
+    return number_1 + number_2;
 }
-console.log( add(4,2) )
+
+console.log(add(4,2));
+
 //arrow functions
 const multiply = (x,y) => x * y;
 
 console.log(multiply(2,5));
-/**Javascript Arrays (related) */
-const scores =[45,56,67,67,78];
+
+/** Javascript Arrays (related) */
+const scores = [45,56,67,67,78];
+
 //access array_name[index]
 
 //78
 console.log(scores[4]);
+
 //67
 console.log(scores[2]);
+
 //45
-console.log(scores[1]);
-//56
 console.log(scores[0]);
+
+//56
+console.log(scores[1]);
+
 let student_names = ["omondi","wafula","kiprotich","nyambane","toipan"];
+
 //print out kiprotich on the console window
 console.log(student_names[2]);
 
@@ -91,31 +99,38 @@ let governors = [
   [1,"Abdullswamad Sherrif"],
   [21,"Irungu Kang'ata"]
 ];
+
 //The governor of county number 1 is Abdullswamad Sherrif
-console.log("The governor of county number" ,governors[1][0]," is " ,governors[1][1]);
+console.log(
+    "The governor of county number",
+    governors[1][0],
+    "is",
+    governors[1][1]
+);
+
 //map (perform an operation on each element)
 let doubled = scores.map(x => x * 2); //multiply each score by 2
 console.log(doubled);
 
 //properties
-//The class has j students (student_names)
-console.log("The class has ", student_names.length, " students");
+//The class has j students (student_names )
+console.log("The class has", student_names.length, "students");
 
 //Kenya has b governors
-console.log("Kenya has " ,governors.length, " governors");
+console.log("Kenya has", governors.length, "governors");
 
 //for
 for(let index in scores){
     console.log(scores[index]);
 }
-//for of
+
 for(let score of scores){
     console.log(score);
 }
 
-//forEach
+//for each
 scores.forEach(function(score){
-    console.log("score: ",score);
+    console.log("score:", score);
 });
 
 const student = {
@@ -127,69 +142,116 @@ const student = {
     course: "BBIT",
     group: "2A",
     attendance: 20,
+
     addAttendance: function(){
-        this.attendance = this.attendance + 1;
-        //this.attendance +1;
+        this.attendance += 1;
+        //this.attendance + 1;
     }
 };
 
 //accessing items
+
 //student name
-console.log ('My name is' ,
-     student.name,"from ",
+console.log(
+    'My name is',
+    student.name,
+    "from",
     student["admission number"],
-    " university"
+    "university"
 );
 
-// a method in the object
+//a method in the object
 student.addAttendance(); //add attendance by 1
 console.log(student.attendance); //21
 
-//array of objects
-let bbit_2b_students =  [
-    {adm: 223251, name: "Blessing"},
-    {adm: 192977, name: "Ryan"},
-    {adm: 222024, name: "Ambrose"},
-    {adm: 220941, name: "Neema"}
+//array of objectsf an object as an array
+
+let bbit_2b_students = [
+    {adm:223251, name:"Blessing"},
+    {adm:192977, name:"Ryan"},
+    {adm:222024, name:"Ambrose"},
+    {adm:220941, name:"Neema"}
 ];
-//Print out the names of all students in bbit 2b using a loop
+
+//print out the names of all students in bbit 2b using a loop
 bbit_2b_students.forEach(function(student){
     console.log(student.name);
-});
+}); 
 
-//@TODO : Show looping of objects
+//@TODO :Show looping of objects
+//getting the keys of an object as an array
 
-//getting the keys of an aboject as an array
 console.log(Object.keys(student));
-
-//getting the values of an object as an array
+//getting the keys of an object as an array
 console.log(Object.values(student));
 
 //getting both keys and values of an object as an array
 console.log(Object.entries(student));
 
-/* DOM - Document Object Model (tree-like) */
+// DOM-Document Object Model
 console.log(document);
 console.log(document);
 
-//Elements on our page (variables)
+//Elements on our page(variables)
 const heading = document.querySelector("#mainHeading");
 console.log(heading);
+
 const previewImage = document.querySelector("img");
 console.log(previewImage);
-const aboutSection = document.getElementById('about');
+
+const aboutSection = document.getElementById("about");
 console.log(aboutSection);
 
-//all the sections
-const allSections = document.querySelectorAll('section');
+//all the sections 
+const allSections = document.querySelectorAll("section");
 console.log(allSections);
 
-const allNavLinks = document.querySelectorAll('nav a');
+const allNavLinks = document.querySelectorAll("nav a");
 console.log(allNavLinks);
 
-//getting an element
+// FIXED TYPO ONLY
 let aboutParagraph = document.querySelector("#about p");
 
 //change its text
 aboutParagraph.textContent = "This text was changed!";
-aboutParagraph.style.color = "red";
+aboutParagraph.style.colour = "red";
+
+//setting/setter - updating the page from js
+//via the DOM
+previewImage.setAttribute("title" , "New Title of Image ");
+previewImage.setAttribute("alt" , "New alternate text for the image ");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+//Event Handling - Event(user events - click , key events ,scroll)
+
+//get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn") ;
+let demoText = document.querySelector("#demoText");
+
+//we are handling the click event for the button with an id of changeTextBtn
+changeTextBtn.addEventListener("click",function(event){
+    console.log("someone clicked me ");
+    demoText.textContent = "I have been changed when you clicked";
+    demoText.style.color = "orange";
+    demoText.style.frontSize = "16PX";
+});
+// use case 2
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn");
+highlightSectionsBtn.addEventListener("click" ,function(event){
+    //one
+    document.querySelector("#about").classList.toggle("section-highlight");
+    //highlight all sections
+    //document.querySelectorAll("section").classList.toggle("section-highlight");
+
+    document.querySelectorAll("section").forEach(function(section){
+        section.classList.toggle("section-highlight");
+    });
+
+});
+// get the textbox with id nameInput
+document.querySelector("#nameInput").addEventListener("input" ,function(event){
+    document.querySelector("#nameOutput").textContent = 
+    "Hello" +document.querySelector("#nameInput").value + "!";
+
+});
