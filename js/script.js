@@ -255,3 +255,64 @@ document.querySelector("#nameInput").addEventListener("input" ,function(event){
     "Hello" +document.querySelector("#nameInput").value + "!";
 
 });
+// Case 4 - Character Counter
+let gtaCommentText = document.querySelector("#commentInput");
+let charCountParagraph = document.querySelector("#charCount");
+
+gtaCommentText.addEventListener("input", function(e) {
+
+    // Count the number of characters
+    let numberOfChars = gtaCommentText.value.length;
+
+    // Update the paragraph
+    charCountParagraph.textContent = "Characters: " + numberOfChars;
+
+    // Prevent the user from typing after 60 characters
+    if (numberOfChars > 60) {
+        gtaCommentText.value = gtaCommentText.value.substring(0, 60);
+        charCountParagraph.textContent = "Characters: 60";
+    }
+});
+
+
+// Case 5 - Keyboard Events
+let keyOutputParagraph = document.querySelector("#keyOutput");
+
+// When a key is pressed anywhere on the page
+document.addEventListener("keydown", function(event) {
+
+    // Display the key that was pressed
+    keyOutputParagraph.textContent = "You pressed: " + event.key;
+
+});
+//case 6 -todo list,wish list
+let wishListInput = document.querySelector("#wishListInput");
+let wishListButton = document.querySelector("#wishListForm button");
+//<ul> </ul>
+let wishListItems = document.querySelector("#wishListItems");
+
+wishListButton.addEventListener("click" ,function(event){
+    //prevent the form from being submitted
+    event.preventDefault();
+
+    //read whatever is in th e wishListInput
+    let wishListInputValue = wishListInput.value;
+
+    //update the list if the wishListInputValue
+    //what is the difference between != "" and null
+
+    if(wishListInputValue != ""){
+        //console.log(wishListInputValue);
+        let li = document.createElement("li");
+        let button = document.createElement("button");
+        button.textContent = "Delete";
+        li.textContent = wishListInputValue;
+
+        li.appendChild(button);
+        //we append the list to the UL
+        wishListItems.appendChild(li);
+
+        //finally we clear what the user typed in the input field
+        wishListInput.value = "";
+    }
+});
